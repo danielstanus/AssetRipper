@@ -80,6 +80,10 @@ public enum FormatVersion
 	/// 2020.1 to x
 	/// </summary>
 	LargeFilesSupport = 22,
+	/// <summary>
+	/// Unity 6000.6+
+	/// </summary>
+	Unknown_23 = 23,
 }
 internal static class FormatVersionExtensions
 {
